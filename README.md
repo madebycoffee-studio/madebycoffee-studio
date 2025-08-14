@@ -1,16 +1,30 @@
-## Hi there 👋
+# Made By Coffee | Web & Design Studio
+ 
+Creative digital solutions for web, branding, and visual design.
 
-<!--
-**madebycoffee-studio/madebycoffee-studio** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+## 🚀 What I Do
+- **Web Development** — Modern, responsive websites & web apps.
+- **Digital Design** — Branding, UI/UX, graphics, and 3D renders.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🛠 Tech Stack
+**Frontend:** React, Next.js, TypeScript, Tailwind CSS
+
+**Backend:** Node.js, Express
+
+**Database:** PostgreSQL, Prisma
+
+**Design:** Blender, Affinity Photo, Figma
+
+---
+
+## 📫 Get in Touch
+**Website:** [madebycoffee.se](https://madebycoffee.se) *(coming soon)*  
+**Email:** rasmus@madebycoffee.se  
+
+---
+
+> Good ideas start with coffee. Great ideas start here.
